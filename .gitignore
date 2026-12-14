@@ -114,3 +114,4 @@ simulator/sniper/test_results/
 simulator/sniper/.vscode/*
 .vscode/*
 
+traces/*
